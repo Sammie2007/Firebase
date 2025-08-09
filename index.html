@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ponmi-Sukky-Sammie Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>💬 Ponmi-Sukky-Sammie Chat</h1>
+
+  <div id="userSelect" class="user-select">
+    <p>Select your name:</p>
+    <button data-user="Ponmi" style="color:green;">Ponmi</button>
+    <button data-user="Sukky" style="color:purple;">Sukky</button>
+    <button data-user="Sammie" style="color:blue;">Sammie (You)</button>
+  </div>
+
+  <div id="chatApp" style="display:none;">
+    <div id="chat-window"></div>
+    <input type="text" id="messageInput" placeholder="Type a message..." />
+    <button id="sendBtn">Send</button>
+
+    <hr />
+
+    <h2>🎯 Side Quest Quiz</h2>
+    <div id="quiz">
+      <div id="quiz-question"></div>
+      <div id="quiz-options"></div>
+      <input id="quiz-answer" placeholder="Or type your answer here" style="display:none;" />
+      <button id="quiz-submit">Submit Answer</button>
+      <p id="quiz-result"></p>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
